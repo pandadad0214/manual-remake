@@ -4,6 +4,8 @@
 
 This is a rewrite of the file you upload. It is not an official or certified replacement for the manufacturer's manual and makes no safety, standards or compliance claim.
 
+**Latest release:** [github.com/pandadad0214/manual-remake/releases/latest](https://github.com/pandadad0214/manual-remake/releases/latest) (versioned source for the Apify Actor). To run it, use the Apify link in **How to use this** below.
+
 ## Part of [Panda Federation](https://pandafederation.com/)
 
 [![Part of Panda Federation](https://pandafederation.com/assets/badge.svg)](https://pandafederation.com/)
